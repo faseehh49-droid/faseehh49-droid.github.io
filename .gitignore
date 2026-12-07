@@ -1,1 +1,3 @@
+# local build helper scripts
 _make_og.py
+deploy.sh
