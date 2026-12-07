@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://faseehh49-droid.github.io/sitemap.xml
